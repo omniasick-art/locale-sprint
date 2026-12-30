@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS site_credentials (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  iv TEXT NOT NULL,
+  ciphertext TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
